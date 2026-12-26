@@ -2,10 +2,10 @@
 const data = {
     personal: {
         name: "Nikhil Yadav",
-        title: "Software Engineer | Full-Stack Development, Data Systems & AI Applications",
+        title: "AI Engineer | LLM Applications, RAG and Python Backends",
         university: "Shri Ramswaroop Memorial University, Lucknow, India",
-        degree: "B. Tech in Computer Science (Sep 2022 - July 2026)",
-        location: "Lucknow, Uttar Pradesh, India",
+        degree: "B. Tech in Computer Science (2022 - 2026)",
+        location: "Bengaluru, India",
         phone: "+91-7518987201",
         email: "nikhil3nika@gmail.com",
         github: "https://github.com/nikpomp",
@@ -14,40 +14,72 @@ const data = {
         linkedinUsername: "in/nik0096",
         leetcode: "https://leetcode.com/u/UNK17/",
         leetcodeUsername: "u/UNK17",
-        summary: "Computer Science undergraduate with experience building end-to-end software systems, database-backed applications, and AI-powered solutions. Developed full-stack ERP platforms, recommendation engines, and misinformation detection workflows using Python, JavaScript, SQL, and modern ML frameworks. Strong problem-solving ability with experience translating real-world requirements into scalable technical solutions. Interested in Forward Deployed Engineering, Software Engineering, and AI Platform roles."
+        summary: "Computer Science graduate who builds LLM applications in Python with FastAPI and PostgreSQL. Focused on what makes AI features dependable: evaluation on held-out data, checks on model output, and human approval for risky actions."
     },
     goals: [
-        { name: "AI Platforms & Infrastructure", desc: "Building scalable AI verification chatbots and ML pipelines", color: "#00F2FE" },
-        { name: "Full-Stack Systems", desc: "Enterprise database schema design and responsive web apps", color: "#4FACFE" },
-        { name: "Forward Deployed Engineering", desc: "Translating complex customer needs into production code", color: "#ffe66d" },
-        { name: "Data Optimization", desc: "Query performance tuning and clean relational data modeling", color: "#a8e6cf" },
-        { name: "Leadership & Collaboration", desc: "Coordinating tech workshops, sports events, and hackathons", color: "#ff8b94" }
+        {
+            "name": "LLM Applications",
+            "desc": "Tool-calling agents and RAG with checked output",
+            "color": "#00F2FE"
+        },
+        {
+            "name": "Evaluation",
+            "desc": "Measuring AI features on held-out data",
+            "color": "#4FACFE"
+        },
+        {
+            "name": "Python Backends",
+            "desc": "Reliable APIs with FastAPI and PostgreSQL",
+            "color": "#a8e6cf"
+        }
     ],
     skillsCategories: [
         {
-            category: "Programming",
-            icon: "💻",
-            skills: ["Python", "JavaScript", "C++", "SQL"]
+            "category": "AI & LLMs",
+            "icon": "🤖",
+            "skills": [
+                "LLM APIs",
+                "Tool calling",
+                "Structured output",
+                "RAG",
+                "Hybrid search",
+                "Embeddings",
+                "Evaluation",
+                "scikit-learn",
+                "NumPy"
+            ]
         },
         {
-            category: "Backend & APIs",
-            icon: "⚙️",
-            skills: ["REST APIs", "Database Design", "Data Modeling", "CRUD Workflows"]
+            "category": "Languages",
+            "icon": "💻",
+            "skills": [
+                "Python",
+                "SQL",
+                "TypeScript",
+                "JavaScript"
+            ]
         },
         {
-            category: "Databases",
-            icon: "🗄️",
-            skills: ["MySQL", "SQL Query Optimization", "Relational Schemas"]
+            "category": "Backend",
+            "icon": "⚙️",
+            "skills": [
+                "FastAPI",
+                "Pydantic",
+                "SQLAlchemy",
+                "PostgreSQL",
+                "MySQL",
+                "REST APIs"
+            ]
         },
         {
-            category: "AI & Data",
-            icon: "🤖",
-            skills: ["Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch", "NLP", "TF-IDF", "Cosine Similarity"]
-        },
-        {
-            category: "Tools & Environment",
-            icon: "🛠️",
-            skills: ["Git", "GitHub", "VS Code", "Linux", "Web Server"]
+            "category": "Tools",
+            "icon": "🛠️",
+            "skills": [
+                "pytest",
+                "Git",
+                "GitHub Actions",
+                "Docker"
+            ]
         }
     ],
     experience: [
@@ -57,55 +89,75 @@ const data = {
             duration: "Jun 2023 - Aug 2023",
             location: "Remote / India",
             highlights: [
-                "Designed and maintained structured MySQL databases for client project records, improving data organization and query reliability.",
-                "Collaborated with engineering teams to improve backend data workflows and reporting performance for internal tools."
+                "Designed and maintained MySQL databases for client project records.",
+                "Worked with engineers on backend data workflows and reporting for internal tools."
             ]
         }
     ],
     projects: [
         {
-            id: "erp",
-            title: "ERP System Development",
-            tagline: "Full-Stack Enterprise Application",
-            category: "Full-Stack / Database",
-            highlights: [
-                "Designed and developed a centralized ERP platform supporting inventory, employee management, and billing workflows.",
-                "Built relational MySQL schema supporting 50+ inventory and employee operations with business-critical CRUD flows.",
-                "Developed responsive interfaces using HTML, CSS, and JavaScript for cross-module usability."
+            "id": "invoice-agent",
+            "title": "Invoice Agent",
+            "tagline": "Invoice checking with human approval",
+            "category": "LLM Agent",
+            "highlights": [
+                "Extracts fields from PDF invoices, checks them against purchase orders and queues them for human approval.",
+                "The tool-calling agent has read-only lookups, so instructions hidden in an invoice cannot trigger a payment.",
+                "Code checks flag values missing from the source PDF, wrong totals, duplicates and invalid GSTINs.",
+                "On unseen synthetic layouts, Gemini read every field correctly on 30 invoices, while hand-written rules got 9.5% of fields."
             ],
-            tech: ["HTML", "CSS", "JavaScript", "MySQL", "CRUD APIs", "Database Design"]
+            "tech": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "LLM tool calling",
+                "pytest"
+            ],
+            "url": "https://github.com/nikpomp/invoice-agent"
         },
         {
-            id: "misinfo",
-            title: "AI-Based Misinformation Detection Platform",
-            tagline: "NLP / Machine Learning / Interactive Chatbot",
-            category: "AI / Machine Learning / NLP",
-            highlights: [
-                "Built an NLP-powered verification system to analyze text content and identify potentially misleading information.",
-                "Implemented preprocessing pipelines with tokenization, cleaning, and TF-IDF vectorization.",
-                "Designed a real-time plugin workflow for automated verification and user feedback integration.",
-                "Built an interactive AI verification chatbot that accepts user-submitted text, returns credibility scores, and explains classification results in natural language."
+            "id": "docs-qa",
+            "title": "Docs Q&A",
+            "tagline": "Answers backed by exact quotes",
+            "category": "RAG",
+            "highlights": [
+                "Hybrid retrieval merges keyword and vector rankings with reciprocal rank fusion.",
+                "Measured on 35 labelled questions over 520 passages: right passage in the top five for 77%, against 60% for keyword search alone.",
+                "Verifies every quote against its source. With Gemini, it refused all 10 unanswerable questions and answered 25 of 35 answerable ones."
             ],
-            tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "Machine Learning", "Chatbot UI"]
+            "tech": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL full-text search",
+                "scikit-learn"
+            ],
+            "url": "https://github.com/nikpomp/docs-qa"
         },
         {
-            id: "recommendation",
-            title: "Product Recommendation Engine",
-            tagline: "Content-Based ML Recommendation Service",
-            category: "Machine Learning / Data Science",
-            highlights: [
-                "Developed a recommendation service using content-based filtering and cosine similarity.",
-                "Processed product metadata with Pandas and Scikit-learn to generate personalized recommendations."
+            "id": "event-ticket-booking",
+            "title": "Event Ticket Booking",
+            "tagline": "Full-stack booking app",
+            "category": "Backend / Full-Stack",
+            "highlights": [
+                "Search, book and cancel tickets, with JWT login and separate admin tools.",
+                "Row locks prevent overselling, proven by concurrency tests.",
+                "72 backend tests with 99% line coverage."
             ],
-            tech: ["Python", "Pandas", "Scikit-learn", "Cosine Similarity", "Data Processing"]
+            "tech": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "React"
+            ],
+            "url": "https://github.com/nikpomp/event-ticket-booking"
         }
     ],
     education: [
         {
             degree: "B. Tech in Computer Science",
             institution: "Shri Ramswaroop Memorial University, Lucknow, India",
-            duration: "Sep 2022 - July 2026",
-            status: "Graduated / Final Year",
+            duration: "2022 - 2026",
+            status: "Graduated",
             details: "Core focus on Software Engineering, AI & Database Systems."
         },
         {
@@ -125,9 +177,9 @@ const data = {
         "Software Engineering"
     ],
     leadership: [
-        "Collaborated with cross-functional teams during internship projects to improve database workflows and reporting systems.",
-        "Participated in hackathons, technical workshops, and peer learning communities.",
-        "Coordinated college sports events involving planning, scheduling, and team management."
+        "Smart India Hackathon participant (drone-based ET sensing).",
+        "Member, Tech Fusion Club.",
+        "Coordinator, Sports Club."
     ],
     planets: [
         {
@@ -135,11 +187,11 @@ const data = {
             color: "#ffd700",
             size: 80,
             milestones: [
-                { title: "Nikhil Yadav", desc: "Software Engineer | Full-Stack, Data Systems & AI Applications" },
-                { title: "Location", desc: "Lucknow, Uttar Pradesh, India" },
-                { title: "Target Roles", desc: "Forward Deployed Engineering, Software Engineering, AI Platform Roles" }
+                { title: "Nikhil Yadav", desc: "AI Engineer | LLM Applications, RAG and Python Backends" },
+                { title: "Location", desc: "Bengaluru, India" },
+                { title: "Target Roles", desc: "AI Engineer" }
             ],
-            skills: [{ name: "Full-Stack" }, { name: "Data Systems" }, { name: "AI Platforms" }]
+            skills: [{ name: "LLM Applications" }, { name: "RAG" }, { name: "Python Backends" }]
         },
         {
             name: "Mercury (Skills)",
@@ -149,11 +201,11 @@ const data = {
             angle: 0,
             speed: 0.005,
             milestones: [
-                { title: "Programming", desc: "Python, JavaScript, C++, SQL" },
-                { title: "Backend & DB", desc: "REST APIs, MySQL, Database Design, CRUD Workflows" },
-                { title: "AI & ML", desc: "Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, NLP" }
+                { title: "AI", desc: "LLM APIs, tool calling, RAG, hybrid search, embeddings, evaluation" },
+                { title: "Languages", desc: "Python, SQL, TypeScript, JavaScript" },
+                { title: "Backend", desc: "FastAPI, Pydantic, SQLAlchemy, PostgreSQL, MySQL" }
             ],
-            skills: [{ name: "Python" }, { name: "JavaScript" }, { name: "SQL" }, { name: "MySQL" }, { name: "PyTorch" }],
+            skills: [{ name: "Python" }, { name: "LLM APIs" }, { name: "RAG" }, { name: "FastAPI" }, { name: "PostgreSQL" }],
             moons: [{ name: "Git" }, { name: "VS Code" }]
         },
         {
@@ -180,66 +232,66 @@ const data = {
             speed: 0.003,
             milestones: [
                 { title: "Hubble Mind", desc: "Software Development Intern (Jun 2023 - Aug 2023)" },
-                { title: "MySQL Databases", desc: "Designed structured client record DBs & improved query reliability." },
-                { title: "Workflow Tuning", desc: "Collaborated to boost backend reporting performance." }
+                { title: "MySQL Databases", desc: "Designed and maintained databases for client project records." },
+                { title: "Data Workflows", desc: "Worked with engineers on reporting for internal tools." }
             ],
             skills: [{ name: "MySQL" }, { name: "Database Design" }, { name: "Query Optimization" }, { name: "Backend" }],
             moons: [{ name: "Teamwork" }, { name: "Reporting" }, { name: "Client Systems" }]
         },
         {
-            name: "Mars (ERP System)",
+            name: "Mars (Invoice Agent)",
             color: "#cd5c5c",
             size: 28,
             distance: 220,
             angle: 4.5,
             speed: 0.002,
             milestones: [
-                { title: "ERP Platform", desc: "Centralized full-stack platform for inventory, billing & employees." },
-                { title: "50+ Operations", desc: "Relational MySQL schema supporting business-critical CRUD workflows." },
-                { title: "Responsive UI", desc: "Cross-module usability with HTML, CSS, JavaScript." }
+                { title: "Human Approval", desc: "Checks PDF invoices against purchase orders. Only a person can approve." },
+                { title: "Safe Tool Calling", desc: "The agent is limited to read-only lookups." },
+                { title: "Evaluation", desc: "120 synthetic invoices, including layouts held out from development." }
             ],
-            skills: [{ name: "Full-Stack" }, { name: "MySQL Schema" }, { name: "CRUD Flows" }],
-            moons: [{ name: "Inventory" }, { name: "Billing" }]
+            skills: [{ name: "LLM tool calling" }, { name: "FastAPI" }, { name: "PostgreSQL" }],
+            moons: [{ name: "Evaluation" }, { name: "Human approval" }]
         },
         {
-            name: "Jupiter (AI Misinfo Detector)",
+            name: "Jupiter (Docs Q&A)",
             color: "#d8ca9d",
             size: 55,
             distance: 280,
             angle: 6,
             speed: 0.0015,
             milestones: [
-                { title: "NLP Verification", desc: "Built system to detect misleading information using NLP & ML." },
-                { title: "TF-IDF Pipeline", desc: "Implemented tokenization, text cleaning, and vectorization." },
-                { title: "Interactive Chatbot", desc: "AI chatbot returning credibility scores & explanations in natural language." }
+                { title: "Hybrid Retrieval", desc: "Merges keyword and vector rankings with reciprocal rank fusion." },
+                { title: "Verified Quotes", desc: "Checks each quote against its source and refuses unsupported answers." },
+                { title: "Measured", desc: "Right passage in the top five for 77% of 35 test questions." }
             ],
-            skills: [{ name: "NLP" }, { name: "TF-IDF" }, { name: "Scikit-learn" }, { name: "AI Chatbot" }],
-            moons: [{ name: "Credibility Scoring" }, { name: "Plugin Workflow" }, { name: "Real-time AI" }]
+            skills: [{ name: "RAG" }, { name: "Hybrid search" }, { name: "scikit-learn" }],
+            moons: [{ name: "Citations" }, { name: "Evaluation" }]
         },
         {
-            name: "Saturn (Recommendation Engine)",
+            name: "Saturn (Ticketing)",
             color: "#fad5a5",
             size: 50,
             distance: 340,
             angle: 7.5,
             speed: 0.001,
             milestones: [
-                { title: "Product Recommender", desc: "Content-based filtering model with Cosine Similarity." },
-                { title: "Data Processing", desc: "Processed metadata with Pandas & Scikit-learn for personal recommendations." }
+                { title: "Event Ticket Booking", desc: "Full-stack booking app that prevents overselling." },
+                { title: "Tested", desc: "72 backend tests with 99% line coverage." }
             ],
-            skills: [{ name: "Cosine Similarity" }, { name: "Pandas" }, { name: "Scikit-Learn" }],
-            moons: [{ name: "Metadata Analysis" }, { name: "Content-Based ML" }]
+            skills: [{ name: "React" }, { name: "FastAPI" }, { name: "PostgreSQL" }],
+            moons: [{ name: "Concurrency" }, { name: "Testing" }]
         },
         {
-            name: "Uranus (Leadership)",
+            name: "Uranus (Activities)",
             color: "#4fd0e7",
             size: 42,
             distance: 400,
             angle: 9,
             speed: 0.0008,
             milestones: [
-                { title: "Hackathons", desc: "Active hacker & participant in technical workshops." },
-                { title: "Sports Coordination", desc: "Coordinated college sports events (planning, scheduling, management)." }
+                { title: "Smart India Hackathon", desc: "Participant (drone-based ET sensing)." },
+                { title: "Clubs", desc: "Member, Tech Fusion Club. Coordinator, Sports Club." }
             ],
             skills: [{ name: "Leadership" }, { name: "Event Planning" }, { name: "Collaboration" }],
             moons: [{ name: "Cross-Functional" }, { name: "Community" }]
@@ -252,11 +304,11 @@ const data = {
             angle: 10.5,
             speed: 0.0005,
             milestones: [
-                { title: "Forward Deployed Eng.", desc: "Integrating core platforms with client environments." },
-                { title: "Software & AI Eng.", desc: "Developing production AI systems and scalable backend infrastructure." }
+                { title: "AI Engineer", desc: "LLM applications, RAG and agents." },
+                { title: "Focus", desc: "AI features that are measured, checked and safe to use." }
             ],
-            skills: [{ name: "Forward Deployed" }, { name: "Software Eng." }, { name: "AI Platforms" }],
-            moons: [{ name: "Production ML" }, { name: "High Impact" }]
+            skills: [{ name: "LLM Applications" }, { name: "RAG" }, { name: "Evaluation" }],
+            moons: [{ name: "Learning" }, { name: "Building" }]
         }
     ]
 };
@@ -276,8 +328,6 @@ window.addEventListener('DOMContentLoaded', () => {
     populateShowcaseData();
     initEventListeners();
     initConstellationBackground();
-    showErpModule('inventory');
-    runRecommendation();
 });
 
 // Web Audio API Cosmic Ambience Generator
@@ -323,187 +373,6 @@ function toggleAudioAmbience() {
         if (label) label.textContent = 'Cosmic Synth On 🎶';
     }
 }
-
-// Interactive Demo Tab Switcher
-window.switchDemoTab = function(tabId) {
-    document.querySelectorAll('.demo-tab-btn').forEach(btn => btn.classList.remove('active'));
-    document.querySelectorAll('.demo-tab-content').forEach(content => content.style.display = 'none');
-
-    const selectedBtn = Array.from(document.querySelectorAll('.demo-tab-btn')).find(b => b.getAttribute('onclick').includes(tabId));
-    if (selectedBtn) selectedBtn.classList.add('active');
-
-    const targetContent = document.getElementById(tabId);
-    if (targetContent) targetContent.style.display = 'block';
-};
-
-// Demo 1: AI Misinformation Detector Simulation Logic
-const misinfoPresets = [
-    {
-        text: "NASA rover discovers organic molecules on Mars surface.",
-        score: 94,
-        keywords: ["nasa", "rover", "organic_molecules", "mars_surface"],
-        explanation: "High semantic similarity with verified scientific publications. Token frequency aligns with authentic astronomy reporting."
-    },
-    {
-        text: "Click this link to claim a free $5,000 gift card immediately!",
-        score: 12,
-        keywords: ["click_link", "claim_free", "gift_card", "urgency_trigger"],
-        explanation: "High spam/phishing feature probability. TF-IDF flags excessive promotional triggers and unverified external domain references."
-    },
-    {
-        text: "New study shows drinking 8 glasses of water daily boosts cognitive function.",
-        score: 88,
-        keywords: ["study", "water_hydration", "cognitive_boost", "health_journal"],
-        explanation: "Consistent with standard health science terminology. High credibility score across empirical medical datasets."
-    }
-];
-
-window.setMisinfoSample = function(idx) {
-    const preset = misinfoPresets[idx];
-    if (preset) {
-        document.getElementById('misinfoInput').value = preset.text;
-    }
-};
-
-window.runMisinfoAnalysis = function() {
-    const inputVal = document.getElementById('misinfoInput').value.trim();
-    if (!inputVal) return;
-
-    const resultBox = document.getElementById('misinfoResult');
-    resultBox.style.display = 'block';
-
-    let matchedPreset = misinfoPresets.find(p => p.text.toLowerCase() === inputVal.toLowerCase());
-    
-    if (!matchedPreset) {
-        const isClickbait = /click|free|win|money|secret|urgent|guaranteed/i.test(inputVal);
-        const score = isClickbait ? Math.floor(Math.random() * 25) + 10 : Math.floor(Math.random() * 30) + 68;
-        const tokens = inputVal.toLowerCase().split(/\s+/).filter(w => w.length > 3).slice(0, 4);
-        matchedPreset = {
-            score: score,
-            keywords: tokens,
-            explanation: isClickbait 
-                ? "Flagged by TF-IDF model: contains transactional urgency triggers and high risk pattern density." 
-                : "Parsed TF-IDF feature vector correlates positively with authentic informative technical prose."
-        };
-    }
-
-    const titleEl = document.getElementById('misinfoScoreTitle');
-    const badgeEl = document.getElementById('misinfoBadge');
-    const barEl = document.getElementById('misinfoProgressBar');
-    const keywordsEl = document.getElementById('misinfoKeywords');
-    const expEl = document.getElementById('misinfoExplanation');
-
-    titleEl.textContent = matchedPreset.score > 60 ? "Authentic / Credible Content" : "Potential Misinformation Risk";
-    badgeEl.textContent = `${matchedPreset.score}%`;
-    badgeEl.style.background = matchedPreset.score > 60 ? "rgba(0, 242, 254, 0.2)" : "rgba(255, 107, 107, 0.2)";
-    badgeEl.style.color = matchedPreset.score > 60 ? "#00f2fe" : "#ff6b6b";
-
-    barEl.style.width = '0%';
-    setTimeout(() => {
-        barEl.style.width = `${matchedPreset.score}%`;
-        barEl.style.background = matchedPreset.score > 60 ? "linear-gradient(90deg, #00f2fe, #4facfe)" : "linear-gradient(90deg, #ff6b6b, #ff4757)";
-    }, 100);
-
-    keywordsEl.innerHTML = matchedPreset.keywords.map(k => `<span class="kw-pill">${k}</span>`).join(' ');
-    expEl.textContent = matchedPreset.explanation;
-};
-
-// Demo 2: ERP Schema Visualizer Logic
-const erpData = {
-    inventory: {
-        title: "Inventory & Stock Schema",
-        operations: "24 CRUD Operations",
-        schema: [
-            "TABLE items (id INT PK, sku VARCHAR(50), item_name VARCHAR(100), stock_qty INT, unit_price DECIMAL(10,2));",
-            "TABLE stock_movements (movement_id INT PK, item_id INT FK, qty_change INT, movement_type ENUM, timestamp DATETIME);",
-            "INDEX idx_sku (sku), idx_item_stock (item_id, stock_qty);"
-        ],
-        apis: ["POST /api/v1/inventory/item", "GET /api/v1/inventory/stock-summary", "PUT /api/v1/inventory/reorder-alert"]
-    },
-    employee: {
-        title: "Employee & HR Management Schema",
-        operations: "18 CRUD Operations",
-        schema: [
-            "TABLE employees (emp_id INT PK, full_name VARCHAR(100), dept_id INT FK, role VARCHAR(50), status ENUM);",
-            "TABLE payroll_records (record_id INT PK, emp_id INT FK, base_salary DECIMAL, tax_deductions DECIMAL, pay_date DATE);",
-            "INDEX idx_emp_dept (dept_id), idx_payroll_date (pay_date);"
-        ],
-        apis: ["GET /api/v1/hr/employees", "POST /api/v1/hr/payroll/process", "PUT /api/v1/hr/department-transfer"]
-    },
-    billing: {
-        title: "Billing & Invoicing Workflow Schema",
-        operations: "16 CRUD Operations",
-        schema: [
-            "TABLE invoices (invoice_id INT PK, client_id INT FK, total_amount DECIMAL, payment_status ENUM, invoice_date DATE);",
-            "TABLE invoice_items (item_id INT PK, invoice_id INT FK, product_id INT, quantity INT, subtotal DECIMAL);",
-            "INDEX idx_invoice_status (payment_status), idx_client_inv (client_id);"
-        ],
-        apis: ["POST /api/v1/billing/invoice/generate", "GET /api/v1/billing/receivables", "PUT /api/v1/billing/payment-status"]
-    }
-};
-
-window.showErpModule = function(modKey) {
-    document.querySelectorAll('.erp-mod-btn').forEach(btn => btn.classList.remove('active'));
-    const btn = Array.from(document.querySelectorAll('.erp-mod-btn')).find(b => b.getAttribute('onclick').includes(modKey));
-    if (btn) btn.classList.add('active');
-
-    const mod = erpData[modKey];
-    const display = document.getElementById('erpModuleDisplay');
-    if (!mod || !display) return;
-
-    display.innerHTML = `
-        <div class="erp-card-header">
-            <h4>${mod.title}</h4>
-            <span class="erp-badge">${mod.operations}</span>
-        </div>
-        <div class="erp-code-block">
-            <h5>MySQL Relational Schema:</h5>
-            <pre><code>${mod.schema.join('\n')}</code></pre>
-        </div>
-        <div class="erp-apis-block">
-            <h5>Business-Critical REST Endpoints:</h5>
-            <div class="api-pills-list">
-                ${mod.apis.map(a => `<span class="api-pill">${a}</span>`).join('')}
-            </div>
-        </div>
-    `;
-};
-
-// Demo 3: Product Recommendation Engine Logic
-const recData = {
-    python: [
-        { name: "Scikit-Learn ML Suite", score: "0.98 Cosine Similarity", desc: "Primary vectorization & model evaluation toolkit." },
-        { name: "Pandas Data Pipeline", score: "0.95 Cosine Similarity", desc: "Metadata transformation & DataFrame processing." },
-        { name: "TF-IDF Vectorizer", score: "0.91 Cosine Similarity", desc: "Text feature extraction & n-gram weighting." }
-    ],
-    javascript: [
-        { name: "Three.js 3D Engine", score: "0.97 Cosine Similarity", desc: "WebGL interactive space graphics & particle galaxy." },
-        { name: "Vanilla JS Async APIs", score: "0.94 Cosine Similarity", desc: "Zero-dependency client state management & DOM manipulation." },
-        { name: "REST API Integration", score: "0.89 Cosine Similarity", desc: "Asynchronous backend payload streaming." }
-    ],
-    sql: [
-        { name: "MySQL Relational Schemas", score: "0.99 Cosine Similarity", desc: "50+ operation normalized table structures & FK index tuning." },
-        { name: "SQL Query Optimization", score: "0.96 Cosine Similarity", desc: "B-Tree index utilization & JOIN performance tuning." },
-        { name: "CRUD Workflow APIs", score: "0.92 Cosine Similarity", desc: "Transactional data consistency & ACID compliance." }
-    ]
-};
-
-window.runRecommendation = function() {
-    const select = document.getElementById('recSelect');
-    const resultsContainer = document.getElementById('recResults');
-    if (!select || !resultsContainer) return;
-
-    const val = select.value;
-    const items = recData[val] || recData['python'];
-
-    resultsContainer.innerHTML = items.map(item => `
-        <div class="rec-card">
-            <div class="rec-score">${item.score}</div>
-            <h4>${item.name}</h4>
-            <p>${item.desc}</p>
-        </div>
-    `).join('');
-};
 
 // Populate Modern Showcase UI
 function populateShowcaseData() {
@@ -556,7 +425,7 @@ function populateShowcaseData() {
             card.className = 'glass-card project-card';
             card.innerHTML = `
                 <div class="project-category-badge">${proj.category}</div>
-                <h3>${proj.title}</h3>
+                <h3><a href="${proj.url}" target="_blank" rel="noopener" style="color: inherit">${proj.title}</a></h3>
                 <p class="project-tagline">${proj.tagline}</p>
                 <ul class="project-highlights">
                     ${proj.highlights.map(h => `<li>${h}</li>`).join('')}
@@ -564,6 +433,7 @@ function populateShowcaseData() {
                 <div class="project-tech-stack">
                     ${proj.tech.map(t => `<span class="tech-pill">${t}</span>`).join('')}
                 </div>
+                <a class="project-link" href="${proj.url}" target="_blank" rel="noopener">View code on GitHub ↗</a>
             `;
             projectsGrid.appendChild(card);
         });
@@ -607,19 +477,6 @@ window.showScreen = function(screenId) {
 
     if (screenId === 'detailed') {
         initDetailedSolarSystem();
-    }
-};
-
-window.navigateToResume = function (fromScreen) {
-    window.lastScreen = fromScreen || currentScreen;
-    showScreen('resume');
-};
-
-window.closeResume = function () {
-    if (window.lastScreen) {
-        showScreen(window.lastScreen);
-    } else {
-        showScreen('showcase');
     }
 };
 
@@ -733,7 +590,7 @@ function showPlanetInfo(planet) {
         });
     }
 
-    const skills = document.getElementById('skills');
+    const skills = document.getElementById('planetSkills');
     skills.innerHTML = '<h3 style="color:#4FACFE; margin-top:15px; margin-bottom:10px;">Key Skills & Technologies</h3>';
     if (planet.skills) {
         skills.innerHTML += `<div style="display:flex; flex-wrap:wrap; gap:8px;">${planet.skills.map(s => `<div class="skill-item">${s.name}</div>`).join('')}</div>`;

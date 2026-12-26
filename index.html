@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikhil Yadav | Software Engineer & AI Applications</title>
-    <meta name="description" content="Portfolio of Nikhil Yadav - Software Engineer specializing in Full-Stack Development, Data Systems, MySQL Schemas, and AI Applications." />
+    <title>Nikhil Yadav | AI Engineer</title>
+    <meta name="description" content="Nikhil Yadav is an AI Engineer building LLM applications, RAG and tool-calling agents with Python, FastAPI and PostgreSQL." />
     <meta name="author" content="Nikhil Yadav" />
+    <link rel="canonical" href="https://nikpomp.github.io/Nikhil_Portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nikpomp.github.io/Nikhil_Portfolio/">
+    <meta property="og:title" content="Nikhil Yadav | AI Engineer">
+    <meta property="og:description" content="LLM applications, RAG and Python backends.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,9 +34,8 @@
             <nav class="nav-links">
                 <a href="#overview" onclick="showScreen('showcase')">About</a>
                 <a href="#skills" onclick="showScreen('showcase')">Skills</a>
-                <a href="#experience" onclick="showScreen('showcase')">Experience</a>
                 <a href="#projects" onclick="showScreen('showcase')">Projects</a>
-                <a href="#interactive-demos" onclick="showScreen('showcase')">AI Demos</a>
+                <a href="#experience" onclick="showScreen('showcase')">Experience</a>
                 <a href="#education" onclick="showScreen('showcase')">Education</a>
                 <a href="#contact" onclick="showScreen('showcase')">Contact</a>
             </nav>
@@ -68,16 +72,16 @@
                     <div class="hero-text-content">
                         <div class="hero-badge">
                             <span class="badge-dot"></span>
-                            CS @ SRMU '26 • Open to Forward Deployed & Software Eng Roles
+                            CS graduate, SRMU 2026 • Open to AI Engineer roles
                         </div>
                         <h1 class="hero-title">
                             Hi, I'm <span class="gradient-text">Nikhil Yadav</span>
                         </h1>
                         <h2 class="hero-subtitle">
-                            Software Engineer | Full-Stack Development, Data Systems & AI Applications
+                            AI Engineer | LLM Applications, RAG and Python Backends
                         </h2>
                         <p class="hero-bio">
-                            Computer Science undergraduate with experience building end-to-end software systems, database-backed applications, and AI-powered solutions. Developed full-stack ERP platforms, recommendation engines, and misinformation detection workflows using Python, JavaScript, SQL, and ML frameworks.
+                            Computer Science graduate who builds LLM applications in Python with FastAPI and PostgreSQL. Focused on what makes AI features dependable: evaluation on held-out data, checks on model output, and human approval for risky actions.
                         </p>
 
                         <!-- Quick Info Contact Chips -->
@@ -89,7 +93,7 @@
                                 <span>📞</span> +91-7518987201
                             </a>
                             <span class="chip">
-                                <span>📍</span> Lucknow, UP, India
+                                <span>📍</span> Bengaluru, India
                             </span>
                             <a href="https://github.com/nikpomp" target="_blank" rel="noopener" class="chip">
                                 <span>🐙</span> github.com/nikpomp
@@ -104,17 +108,13 @@
 
                         <!-- Action Buttons -->
                         <div class="hero-buttons">
-                            <a href="#interactive-demos" class="btn btn-primary-glow">🎮 Try Live AI Demos</a>
-                            <a href="#projects" class="btn btn-secondary-glass">Explore Projects</a>
+                            <a href="#projects" class="btn btn-secondary-glass">Explore AI Projects</a>
                             <button class="btn btn-secondary-glass" onclick="showScreen('detailed')">
                                 🌌 3D Universe View
                             </button>
                             <a href="Nikhil_Yadav_Resume.pdf" target="_blank" download="Nikhil_Yadav_Resume.pdf" class="btn btn-primary-glow">
-                                📥 Download Official PDF Resume
+                                📥 Download AI Engineer CV
                             </a>
-                            <button class="btn btn-outline" onclick="navigateToResume('showcase')">
-                                📄 View Web Resume
-                            </button>
                         </div>
                     </div>
                 </div>
@@ -131,17 +131,6 @@
                 </div>
             </section>
 
-            <!-- Work Experience Section -->
-            <section id="experience" class="showcase-section">
-                <div class="section-header">
-                    <span class="section-subtitle">Professional Background</span>
-                    <h2 class="section-title">Work Experience</h2>
-                </div>
-                <div id="showcaseExperience" class="experience-list">
-                    <!-- Populated dynamically via app.js -->
-                </div>
-            </section>
-
             <!-- Featured Projects Section -->
             <section id="projects" class="showcase-section">
                 <div class="section-header">
@@ -153,89 +142,14 @@
                 </div>
             </section>
 
-            <!-- UNIQUE INTERACTIVE DEMOS SECTION -->
-            <section id="interactive-demos" class="showcase-section">
+            <!-- Work Experience Section -->
+            <section id="experience" class="showcase-section">
                 <div class="section-header">
-                    <span class="section-subtitle">Interactive Project Sandbox</span>
-                    <h2 class="section-title">Try Nikhil's Systems Live</h2>
-                    <p class="section-desc">Experience real-time interactive simulations of Nikhil's AI & Full-Stack projects right here in your browser.</p>
+                    <span class="section-subtitle">Professional Background</span>
+                    <h2 class="section-title">Work Experience</h2>
                 </div>
-
-                <div class="demo-tabs-container">
-                    <div class="demo-tab-buttons">
-                        <button class="demo-tab-btn active" onclick="switchDemoTab('misinfo-demo')">🤖 AI Misinformation Detector</button>
-                        <button class="demo-tab-btn" onclick="switchDemoTab('erp-demo')">🗄️ ERP System & DB Visualizer</button>
-                        <button class="demo-tab-btn" onclick="switchDemoTab('rec-demo')">🎯 Product Recommender Engine</button>
-                    </div>
-
-                    <!-- DEMO 1: AI Misinformation Chatbot Simulator -->
-                    <div id="misinfo-demo" class="demo-tab-content active glass-card">
-                        <div class="demo-header">
-                            <h3>AI Misinformation Verification Sandbox</h3>
-                            <p>Test the NLP pipeline (TF-IDF vectorization & classification model) by entering news or choosing a sample statement below.</p>
-                        </div>
-                        <div class="demo-samples">
-                            <span class="sample-title">Preset Claims:</span>
-                            <button class="chip-sample" onclick="setMisinfoSample(0)">"NASA rover discovers organic molecules on Mars surface."</button>
-                            <button class="chip-sample" onclick="setMisinfoSample(1)">"Click this link to claim a free $5,000 gift card immediately!"</button>
-                            <button class="chip-sample" onclick="setMisinfoSample(2)">"New study shows drinking 8 glasses of water daily boosts cognitive function."</button>
-                        </div>
-                        <div class="demo-input-group">
-                            <textarea id="misinfoInput" placeholder="Enter any news headline, tweet, or statement to analyze for credibility..."></textarea>
-                            <button class="btn btn-primary-glow" onclick="runMisinfoAnalysis()">Run AI Verification</button>
-                        </div>
-                        <div id="misinfoResult" class="demo-result-box" style="display:none;">
-                            <div class="result-header">
-                                <div>
-                                    <span class="result-label">Credibility Assessment:</span>
-                                    <h4 id="misinfoScoreTitle">Analyzing...</h4>
-                                </div>
-                                <div id="misinfoBadge" class="score-badge">--%</div>
-                            </div>
-                            <div class="progress-bar-bg">
-                                <div id="misinfoProgressBar" class="progress-bar-fill" style="width: 0%;"></div>
-                            </div>
-                            <div class="result-details">
-                                <p><strong>TF-IDF Feature Keywords:</strong> <span id="misinfoKeywords" class="keyword-tags">--</span></p>
-                                <p><strong>Model Natural Language Explanation:</strong> <span id="misinfoExplanation">--</span></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DEMO 2: ERP System & DB Visualizer -->
-                    <div id="erp-demo" class="demo-tab-content glass-card" style="display:none;">
-                        <div class="demo-header">
-                            <h3>ERP Relational Database & 50+ CRUD Operations Visualizer</h3>
-                            <p>Inspect the relational MySQL schema and business-critical operations powering Nikhil's ERP platform.</p>
-                        </div>
-                        <div class="erp-module-selector">
-                            <button class="erp-mod-btn active" onclick="showErpModule('inventory')">📦 Inventory Module</button>
-                            <button class="erp-mod-btn" onclick="showErpModule('employee')">👥 Employee Management</button>
-                            <button class="erp-mod-btn" onclick="showErpModule('billing')">💳 Billing & Invoicing</button>
-                        </div>
-                        <div id="erpModuleDisplay" class="erp-display-box">
-                            <!-- Populated dynamically -->
-                        </div>
-                    </div>
-
-                    <!-- DEMO 3: Product Recommendation Engine -->
-                    <div id="rec-demo" class="demo-tab-content glass-card" style="display:none;">
-                        <div class="demo-header">
-                            <h3>Content-Based ML Recommendation Engine</h3>
-                            <p>Generates real-time product/tech similarity matrix using Cosine Similarity on feature vectors.</p>
-                        </div>
-                        <div class="rec-controls">
-                            <label>Select Target Tech Stack:</label>
-                            <select id="recSelect" onchange="runRecommendation()">
-                                <option value="python">Python & Machine Learning Ecosystem</option>
-                                <option value="javascript">JavaScript Full-Stack Web Stack</option>
-                                <option value="sql">MySQL & Enterprise Database Architecture</option>
-                            </select>
-                        </div>
-                        <div id="recResults" class="rec-cards-grid">
-                            <!-- Populated dynamically -->
-                        </div>
-                    </div>
+                <div id="showcaseExperience" class="experience-list">
+                    <!-- Populated dynamically via app.js -->
                 </div>
             </section>
 
@@ -261,8 +175,8 @@
             <!-- Leadership Section -->
             <section id="leadership" class="showcase-section">
                 <div class="section-header">
-                    <span class="section-subtitle">Extracurricular & Impact</span>
-                    <h2 class="section-title">Leadership & Collaboration</h2>
+                    <span class="section-subtitle">Beyond Work</span>
+                    <h2 class="section-title">Activities</h2>
                 </div>
                 <div class="glass-card leadership-card">
                     <ul id="showcaseLeadership" class="leadership-list">
@@ -276,7 +190,7 @@
                 <div class="glass-card contact-card-cool">
                     <div class="contact-card-badge">
                         <span class="status-pulse"></span>
-                        Available for Forward Deployed Engineering, Software Eng & AI Platform Roles
+                        Available for AI Engineer roles
                     </div>
                     <h2 class="contact-card-title">Let's Connect & <span class="gradient-text">Build Together</span></h2>
                     <p class="contact-card-subtitle">Have a project, opportunity, or idea? Reach out directly across any platform below.</p>
@@ -365,77 +279,10 @@
                 <span class="close-btn" id="closeInfo">&times;</span>
                 <h3 id="planetName"></h3>
                 <div id="milestones"></div>
-                <div id="skills"></div>
+                <div id="planetSkills"></div>
             </div>
         </div>
         <button id="backBtn" class="back-btn" onclick="showScreen('showcase')">Back to Showcase View</button>
-    </div>
-
-    <!-- MAIN SCREEN 3: Resume Viewer Modal -->
-    <div id="resume" class="screen">
-        <div class="resume-container">
-            <div class="resume-paper">
-                <div class="resume-paper-header">
-                    <h1>Nikhil Yadav</h1>
-                    <p>Software Engineer | Full-Stack Development, Data Systems & AI Applications</p>
-                    <p>Lucknow, Uttar Pradesh, India • +91-7518987201 • nikhil3nika@gmail.com</p>
-                    <p>github.com/nikpomp • linkedin.com/in/nik0096 • leetcode.com/u/UNK17</p>
-                </div>
-                <div class="resume-paper-body">
-                    <section class="resume-sec">
-                        <h3>Professional Summary</h3>
-                        <p>Computer Science undergraduate with experience building end-to-end software systems, database-backed applications, and AI-powered solutions. Developed full-stack ERP platforms, recommendation engines, and misinformation detection workflows using Python, JavaScript, SQL, and modern ML frameworks. Strong problem-solving ability with experience translating real-world requirements into scalable technical solutions. Interested in Forward Deployed Engineering, Software Engineering, and AI Platform roles.</p>
-                    </section>
-                    <section class="resume-sec">
-                        <h3>Education</h3>
-                        <p><strong>B. Tech in Computer Science</strong> — Shri Ramswaroop Memorial University, Lucknow, India (Sep 2022 - July 2026)</p>
-                        <p><strong>Secondary & Higher Secondary Education (CBSE)</strong> — Lucknow Public School, Lucknow, India</p>
-                    </section>
-                    <section class="resume-sec">
-                        <h3>Technical Skills</h3>
-                        <p><strong>Programming:</strong> Python, JavaScript, C++, SQL</p>
-                        <p><strong>Backend & APIs:</strong> REST APIs, Database Design, Data Modeling, CRUD Workflows</p>
-                        <p><strong>Databases:</strong> MySQL, SQL Query Optimization</p>
-                        <p><strong>AI & Data:</strong> Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, NLP, TF-IDF</p>
-                        <p><strong>Tools:</strong> Git, GitHub, VS Code</p>
-                    </section>
-                    <section class="resume-sec">
-                        <h3>Work Experience</h3>
-                        <p><strong>Software Development Intern</strong> — Hubble Mind (Jun 2023 - Aug 2023)</p>
-                        <ul>
-                            <li>Designed and maintained structured MySQL databases for client project records, improving data organization and query reliability.</li>
-                            <li>Collaborated with engineering teams to improve backend data workflows and reporting performance for internal tools.</li>
-                        </ul>
-                    </section>
-                    <section class="resume-sec">
-                        <h3>Projects</h3>
-                        <p><strong>ERP System Development</strong> (Full-Stack Application)</p>
-                        <ul>
-                            <li>Designed and developed a centralized ERP platform supporting inventory, employee management, and billing workflows.</li>
-                            <li>Built relational MySQL schema supporting 50+ inventory and employee operations with business-critical CRUD flows.</li>
-                            <li>Developed responsive interfaces using HTML, CSS, and JavaScript for cross-module usability.</li>
-                        </ul>
-                        <p><strong>AI-Based Misinformation Detection Platform</strong> (NLP / Machine Learning / Chatbot)</p>
-                        <ul>
-                            <li>Built an NLP-powered verification system to analyze text content and identify potentially misleading information.</li>
-                            <li>Implemented preprocessing pipelines with tokenization, cleaning, and TF-IDF vectorization.</li>
-                            <li>Designed a real-time plugin workflow for automated verification and user feedback integration.</li>
-                            <li>Built an interactive AI verification chatbot that accepts user-submitted text, returns credibility scores, and explains classification results in natural language.</li>
-                        </ul>
-                        <p><strong>Product Recommendation Engine</strong> (Machine Learning)</p>
-                        <ul>
-                            <li>Developed a recommendation service using content-based filtering and cosine similarity.</li>
-                            <li>Processed product metadata with Pandas and Scikit-learn to generate personalized recommendations.</li>
-                        </ul>
-                    </section>
-                </div>
-            </div>
-            <div class="resume-controls">
-                <button id="backFromResumeBtn" class="resume-back-btn" onclick="closeResume()">Close Resume</button>
-                <a href="Nikhil_Yadav_Resume.pdf" target="_blank" download="Nikhil_Yadav_Resume.pdf" class="download-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">📥 Download PDF File</a>
-                <button class="download-btn" onclick="window.print()">🖨️ Print Resume</button>
-            </div>
-        </div>
     </div>
 
     <!-- Three.js CDN Library -->

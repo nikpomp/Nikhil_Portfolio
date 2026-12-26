@@ -1,42 +1,27 @@
-# 3D Solar System Portfolio
+# Nikhil Yadav | AI Engineer Portfolio
 
-A visually immersive 3D portfolio website built with **Three.js**, representing my professional journey as a dynamic Solar System.
+**Live site: <https://nikpomp.github.io/Nikhil_Portfolio/>**
 
-## 🌌 Core Concept
-This project visualizes my life and skills as a universe:
--   **The Warp (Landing)**: Jumping into my universe.
--   **The Milky Way (Future)**: A view of my future goals and aspirations as distant star systems.
--   **The Solar System (Present)**: An interactive 3D model where planets represent my current skills, milestones, and projects.
+My portfolio as an AI Engineer: LLM applications, RAG and Python backends. It has a normal page and a 3D solar system view of the same content.
 
-## ✨ Features
--   **Interactive 3D World**: Navigate through space using Three.js.
--   **Living Environment**:
-    -   **Procedural Sun**: A rotating, textured 3D sun.
-    -   **Organic Orbits**: Planets drift and wobble naturally in elliptical paths.
-    -   **Meteor Showers**: Periodic meteor bursts streak across the sky.
-    -   **Shooting Stars**: Subtle background movement.
--   **Detailed Info Panels**: Click on any planet to reveal detailed cards about specific skills and achievements.
--   **Responsive UI**: enhanced with glassmorphism effects, sidebars, and smooth transitions.
+## Featured projects
 
-## 🚀 How to Run
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/nikpomp/Nikhil_Portfolio.git
-    ```
-2.  Navigate to the project folder:
-    ```bash
-    cd Nikhil_Portfolio
-    ```
-3.  Run a local server (e.g., using Python):
-    ```bash
-    python3 -m http.server 8000
-    ```
-4.  Open `http://localhost:8000` in your browser.
+| Project | What it does |
+|---|---|
+| [Invoice Agent](https://github.com/nikpomp/invoice-agent) | Checks PDF invoices against purchase orders and queues them for human approval |
+| [Docs Q&A](https://github.com/nikpomp/docs-qa) | Answers questions from documents with verified quotes |
+| [Event Ticket Booking](https://github.com/nikpomp/event-ticket-booking) | Full-stack booking app that prevents overselling |
 
-## 🛠️ Tech Stack
--   **Three.js**: For 3D rendering and animations.
--   **HTML5 / CSS3**: For the overlay UI and styling.
--   **JavaScript**: For application logic and interaction.
+## Run it locally
 
-## 3rd Party Libraries
--   [Three.js](https://threejs.org/) (via CDN)
+```bash
+git clone https://github.com/nikpomp/Nikhil_Portfolio.git
+cd Nikhil_Portfolio
+python3 server.py
+```
+
+This opens <http://localhost:8000>.
+
+## Built with
+
+HTML, CSS, JavaScript and [Three.js](https://threejs.org/) (loaded from a CDN). The page content lives in the `data` object at the top of `app.js`.
