@@ -84,13 +84,12 @@ const data = {
     ],
     experience: [
         {
-            role: "Software Development Intern",
-            company: "Hubble Mind",
-            duration: "Jun 2023 - Aug 2023",
+            role: "SQL Intern",
+            company: "Hubblemind Labs",
+            duration: "Sep 2024 - Oct 2024",
             location: "Remote / India",
             highlights: [
-                "Designed and maintained MySQL databases for client project records.",
-                "Worked with engineers on backend data workflows and reporting for internal tools."
+                "Completed a one-month internship in SQL, working with MySQL."
             ]
         }
     ],
@@ -231,9 +230,8 @@ const data = {
             angle: 3,
             speed: 0.003,
             milestones: [
-                { title: "Hubble Mind", desc: "Software Development Intern (Jun 2023 - Aug 2023)" },
-                { title: "MySQL Databases", desc: "Designed and maintained databases for client project records." },
-                { title: "Data Workflows", desc: "Worked with engineers on reporting for internal tools." }
+                { title: "Hubblemind Labs", desc: "SQL Intern (Sep 2024 - Oct 2024)" },
+                { title: "MySQL", desc: "Completed a one-month internship in SQL." }
             ],
             skills: [{ name: "MySQL" }, { name: "Database Design" }, { name: "Query Optimization" }, { name: "Backend" }],
             moons: [{ name: "Teamwork" }, { name: "Reporting" }, { name: "Client Systems" }]
